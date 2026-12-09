@@ -1,0 +1,52 @@
+{
+  "name": "korean-text-normalize",
+  "version": "1.0.0",
+  "description": "숫자·단위·영문이 섞인 글을 읽는 소리 그대로의 한글 표기로 바꾸는 Node.js 라이브러리 | Normalize Korean text with numbers, units and English into spoken-form Hangul.",
+  "keywords": [
+    "korean",
+    "korea",
+    "text-normalization",
+    "korean-pronunciation",
+    "tts-preprocessing",
+    "한글표기",
+    "발음표기",
+    "숫자읽기",
+    "음성합성전처리",
+    "텍스트정규화",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/text_pronunciation?utm_source=npm&utm_medium=lib&utm_campaign=korean-text-normalize",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-text-normalize.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-text-normalize/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
