@@ -1,6 +1,6 @@
 {
   "name": "korean-text-normalize",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "숫자·단위·영문이 섞인 글을 읽는 소리 그대로의 한글 표기로 바꾸는 Node.js 라이브러리 | Normalize Korean text with numbers, units and English into spoken-form Hangul.",
   "keywords": [
     "korean",
